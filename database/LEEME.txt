@@ -1,0 +1,1 @@
+Usar academico existente. No ejecutar nuevamente el dump sin revisar y respaldar: contiene DROP TABLE. No se incluye script de recreación ni cambios de procedimientos en esta entrega.

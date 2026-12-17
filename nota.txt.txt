@@ -1,0 +1,21 @@
+Continuar Sistema UEP–OPED en Java Web.
+
+Objetivo:
+Adaptar menú con imágenes UEP y crear CRUD de estudiantes.
+
+Antes del CRUD:
+1. Verificar estructura real de academico.estudiante.
+2. Agregar AUTO_INCREMENT a ID_Estudiante, si todavía no lo tiene.
+3. Mantener Documento obligatorio y único.
+4. Revisar estados y procedimientos almacenados.
+5. Conservar relaciones con inscripcion y usuario.
+
+Pendiente ejecutar y compartir capturas:
+SHOW FULL COLUMNS FROM academico.estudiante;
+
+SELECT TABLE_NAME, CONSTRAINT_NAME, UPDATE_RULE, DELETE_RULE
+FROM information_schema.REFERENTIAL_CONSTRAINTS
+WHERE CONSTRAINT_SCHEMA = 'academico'
+  AND REFERENCED_TABLE_NAME = 'estudiante';
+
+No se ha modificado la base de datos.

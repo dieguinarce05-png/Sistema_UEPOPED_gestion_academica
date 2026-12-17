@@ -1,0 +1,1 @@
+Colocar aquí logo.jpg y portada1.jpg, portada2.jpg, portada3.jpg. Esta versión no incorpora ni transforma las imágenes adjuntas. Grupo 5: incluirlas en el inicio y comprobar visualización responsiva.
