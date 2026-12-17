@@ -35,12 +35,6 @@ Conexión local, CarreraDAO, CarreraServlet, PaginaServlet, inicio, menú común
 Diseño responsivo CSS local sin dependencias CDN; menú desplegable con details/summary.
 Bootstrap y las imágenes se incorporarán por el grupo 5; no están integrados en esta entrega.
 
-## Pendiente
-CRUD, búsquedas, navegación por registros, autenticación, reportes e inscripción/calificaciones.
-No desplegar públicamente esta base: las rutas no tienen autenticación.
-No se han migrado aún los HTML originales ni sus llamadas al backend Flask.
-Pendientes SQL detectados: procedimientos de profesores que consultan Especialidad en vez de ID_Especialidad;
-listado de estudiantes no incluye Estado; usuarios contienen marcadores de hash, no credenciales operativas.
 
 ## Grupos
 Grupo 5 mantiene el menú y la identidad visual. Cada grupo sigue CarreraDAO/CarreraServlet/listado.jsp para su módulo.
